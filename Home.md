@@ -1,5 +1,7 @@
-## Welcome to the FlashChat wiki!
+# Welcome to the FlashChat wiki!
 
-We want to develop something of Whatsapp and Messenger Level.
-We have already developed this basic messaging application using Flutter.
-We are trying to incorporate more and more functionalities in this app.
+1. We want to develop something of Whatsapp and Messenger Level.
+2. We have already developed this basic messaging application using Flutter.
+3. We are trying to incorporate more and more functionalities in this app.
+
+![Image](https://raw.githubusercontent.com/JORAWARSINGHSAINI/FlashChat/master/images/5.jpeg)
